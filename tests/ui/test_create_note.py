@@ -41,4 +41,6 @@ def test_create_note(driver):
         note_description
     )
 
-    assert notes_page.is_note_created()
+    assert notes_page.search_note(
+    note_title
+    )
